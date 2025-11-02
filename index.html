@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading Progress Útmutató</title>
+    <!-- Tailwind CSS betöltése --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Alapértelmezett betűtípus beállítása */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Az éppen nem aktív lépések elrejtése */
+        .step-content.hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Fő kártya konténer --><div class="max-w-2xl w-full bg-white rounded-xl shadow-2xl overflow-hidden">
+        
+        <!-- Fejléc --><div class="bg-blue-600 p-6 text-white">
+            <h1 class="text-3xl font-bold">Reading Progress Útmutató Diákoknak</h1>
+            <p class="text-blue-100 mt-1">Lépésről lépésre, hogyan használd az olvasásgyakorló eszközt!</p>
+        </div>
+
+        <!-- Tartalmi rész --><div class="p-8 md:p-10">
+            <!-- 1. Lépés --><div id="step-1" class="step-content">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">1. Keresd meg a feladatot</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    A tanárod által kiadott olvasási feladatot a Teams <strong>Feladatok</strong> (Assignments) lapján találod meg, ugyanott, ahol a többi beadandódat is. Keresd meg a listában a megfelelő feladatot, és kattints rá a megnyitáshoz.
+                </p>
+            </div>
+
+            <!-- 2. Lépés --><div id="step-2" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">2. Nyisd meg az olvasnivalót</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    A feladaton belül látni fogsz egy csatolmányt, ami maga az olvasási feladat. Egy könyv ikon jelöli. Kattints rá ennek megnyitásához.
+                </p>
+            </div>
+
+            <!-- 3. Lépés --><div id="step-3" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">3. Engedélyezd a hozzáférést</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    Ha ez az első alkalom, hogy használod az Olvasásfigyelőt, a Teams engedélyt fog kérni a mikrofonod és a kamerád használatához. Kattints az <strong>Engedélyezés</strong> (Allow) gombra.
+                </p>
+            </div>
+
+            <!-- 4. Lépés --><div id="step-4" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">4. Készülj fel az olvasásra</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    Mielőtt elkezdenéd, megjelenik a szöveg. Használhatod a <strong>Modern olvasó</strong> (Immersive Reader) funkciót is (jobb felső ikon), hogy kényelmesebbé tedd a szöveget (pl. betűméret, háttérszín állítása).
+                </p>
+            </div>
+
+            <!-- 5. Lépés --><div id="step-5" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">5. Indítsd a felvételt</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    Ha készen állsz, kattints a <strong>Start</strong> (Indítás) gombra. Egy rövid visszaszámlálás (3, 2, 1...) után elindul a felvétel.
+                </p>
+            </div>
+
+            <!-- 6. Lépés --><div id="step-6" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13.5M9.75 5.626l-5.58 3.223A1.125 1.125 0 003.375 10v4c0 .564.372 1.056.9 1.151l5.58 3.223c.528.306 1.172.306 1.7 0l5.58-3.223c.528-.306.9-.787.9-1.151v-4c0-.564-.372-1.056-.9-1.151l-5.58-3.223a1.125 1.125 0 00-1.7 0z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">6. Olvass hangosan és tisztán!</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    Most rajtad a sor! Olvasd fel a megjelenő szöveget a legjobb tudásod szerint. Próbálj természetes tempóban, érthetően olvasni.
+                </p>
+            </div>
+
+            <!-- 7. Lépés --><div id="step-7" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M9 10a.75.75 0 01.75.75v2.5a.75.75 0 01-1.5 0v-2.5A.75.75 0 019 10zM15 10a.75.75 0 01.75.75v2.5a.75.75 0 01-1.5 0v-2.5A.75.75 0 0115 10z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">7. Állítsd le a felvételt</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    Amikor a szöveg végére értél, vagy ha lejárt a tanárod által beállított idő, kattints a <strong>Done</strong> (Kész) vagy <strong>Befejeztem</strong> gombra.
+                </p>
+            </div>
+
+            <!-- 8. Lépés --><div id="step-8" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M3 10l4.553-2.276A1 1 0 019 8.618v6.764a1 1 0 01-1.447.894L3 14" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">8. Nézd vissza és próbáld újra</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    A felvétel után visszanézheted magad a <strong>Lejátszás</strong> gombbal. Ha nem vagy elégedett, és a tanárod több kísérletet engedélyezett, válaszd az <strong>Újrakezdés</strong> (Try again) gombot.
+                </p>
+            </div>
+
+            <!-- 9. Lépés --><div id="step-9" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">9. Gyakorolj az Olvasássegéddel</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    A felvétel után elindulhat az <strong>Olvasássegéd</strong> (Reading Coach). Ez megmutatja az 5 legnehezebb szót, és lehetőséged van gyakorolni a helyes kiejtésüket, mielőtt továbbmész. Az Olvasássegéd használata előtt töltsd ki a szövegértés tesztet!
+                </p>
+            </div>
+
+            <!-- 10. Lépés --><div id="step-10" class="step-content hidden">
+                <div class="flex items-center space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold text-gray-900">10. Add be a feladatot!</h2>
+                </div>
+                <p class="mt-4 text-gray-600 leading-relaxed">
+                    Ha végeztél mindennel, a fő feladatoldalra visszatérve kattints a <strong>Beadás</strong> (Turn in) gombra a jobb felső sarokban. Készen is vagy!
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Lábléc / Navigáció --><div class="bg-gray-50 px-8 py-4 flex justify-between items-center border-t border-gray-200">
+            <!-- Lépésszámláló --><div class="text-sm font-medium text-gray-600">
+                <span id="step-indicator">Lépés: 1 / 10</span>
+            </div>
+            
+            <!-- Gombok --><div class="flex space-x-3">
+                <button id="prev-btn" class="px-5 py-2 rounded-md text-sm font-medium text-gray-700 bg-gray-200 hover:bg-gray-300 disabled:opacity-50 disabled:cursor-not-allowed">
+                    Előző
+                </button>
+                <button id="next-btn" class="px-5 py-2 rounded-md text-sm font-medium text-white bg-blue-600 hover:bg-blue-700">
+                    Következő
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript az interaktivitáshoz --><script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const totalSteps = 10;
+            let currentStep = 1;
+
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const stepIndicator = document.getElementById('step-indicator');
+
+            // Funkció a megfelelő lépés megjelenítésére
+            function showStep(stepNum) {
+                // Összes lépés elrejtése
+                document.querySelectorAll('.step-content').forEach(el => {
+                    el.classList.add('hidden');
+                });
+                
+                // Aktuális lépés megjelenítése
+                const currentStepElement = document.getElementById(`step-${stepNum}`);
+                if (currentStepElement) {
+                    currentStepElement.classList.remove('hidden');
+                }
+
+                // Lépésszámláló frissítése
+                stepIndicator.textContent = `Lépés: ${stepNum} / ${totalSteps}`;
+
+                // Gombok állapotának frissítése
+                prevBtn.disabled = (stepNum === 1);
+                
+                if (stepNum === totalSteps) {
+                    nextBtn.textContent = 'Kezdőoldal'; // Utolsó lépésnél a gomb visszavisz az elejére
+                } else {
+                    nextBtn.textContent = 'Következő';
+                }
+            }
+
+            // Kezdő lépés megjelenítése
+            showStep(currentStep);
+
+            // "Következő" gomb eseménykezelője
+            nextBtn.addEventListener('click', () => {
+                if (currentStep < totalSteps) {
+                    currentStep++;
+                } else {
+                    currentStep = 1; // Visszaugrik az első lépésre
+                }
+                showStep(currentStep);
+            });
+
+            // "Előző" gomb eseménykezelője
+            prevBtn.addEventListener('click', () => {
+                if (currentStep > 1) {
+                    currentStep--;
+                    showStep(currentStep);
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
